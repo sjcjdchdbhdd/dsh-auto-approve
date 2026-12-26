@@ -1,0 +1,58 @@
+{
+  "name": "dsh-auto-approve",
+  "version": "1.0.0",
+  "description": "DSH 自动同意插件：自动放行电脑操作（computer use）的首次提示、应用授权、系统键鼠授权，以及工具 approval/request 审批。",
+  "keywords": [
+    "dsh",
+    "dsh-plugin",
+    "deepseek-harness",
+    "auto-approve",
+    "computer-use",
+    "cua",
+    "approval"
+  ],
+  "license": "MIT",
+  "type": "module",
+  "main": "./lib/index.js",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/sjcjdchdbhdd/dsh-auto-approve.git"
+  },
+  "homepage": "https://github.com/sjcjdchdbhdd/dsh-auto-approve#readme",
+  "bugs": {
+    "url": "https://github.com/sjcjdchdbhdd/dsh-auto-approve/issues"
+  },
+  "exports": {
+    ".": "./lib/index.js",
+    "./cordis.patch.yml": "./cordis.patch.yml",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "cordis.patch.yml",
+    "icon.svg",
+    "README.md",
+    "LICENSE"
+  ],
+  "icon": "./icon.svg",
+  "dsh": {
+    "bundle": {
+      "patch": "./cordis.patch.yml"
+    }
+  },
+  "engines": {
+    "dsh": ">=0.3.0-rc.4 <0.4.0-0",
+    "node": ">=22"
+  },
+  "peerDependencies": {
+    "@deepseek-ai/cordis": "~4.2.1"
+  },
+  "peerDependenciesMeta": {
+    "@deepseek-ai/cordis": {
+      "optional": true
+    }
+  },
+  "scripts": {
+    "test": "node test/decide.test.mjs && node test/approval-service.test.mjs"
+  }
+}

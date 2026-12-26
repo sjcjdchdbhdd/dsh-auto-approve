@@ -1,0 +1,13 @@
+# 安装前本机 profile 的备份，含个人配置，绝不入库
+_profile-backup/
+
+# 依赖与打包产物
+node_modules/
+*.tgz
+
+# 编辑器 / 系统杂物
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.log
